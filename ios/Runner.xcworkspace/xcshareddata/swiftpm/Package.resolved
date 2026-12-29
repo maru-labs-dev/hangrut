@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "payment-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tosspayments/payment-sdk-ios.git",
+      "state" : {
+        "revision" : "e0e6dd37a18350c674dc771ab93433fbc77ee931",
+        "version" : "0.1.38"
+      }
+    }
+  ],
+  "version" : 2
+}
