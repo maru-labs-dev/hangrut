@@ -56,11 +56,6 @@ flutter run
 
 실기기로 볼 때는 `lib/common/utils/data.dart`의 주소를 PC LAN IP로 바꿔야 합니다.
 
-강의 서버 기본 계정:
-
-- 이메일: `test@codefactory.ai`
-- 비밀번호: `testtest`
-
 ## 결제 흐름
 
 1. 장바구니에서 주문하기
